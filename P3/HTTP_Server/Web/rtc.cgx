@@ -1,0 +1,11 @@
+t <form>
+t <text>
+t <id>time_val</id>
+c w 1<value>%s</value>
+t </text>
+t <text>
+t <id>date_val</id>
+c w 2<value>%s</value>
+t </text>
+t </form>
+.
